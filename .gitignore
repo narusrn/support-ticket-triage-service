@@ -10,3 +10,9 @@ __pycache__/
 *.db
 *.db-shm
 *.db-wal
+
+# Interview-specific materials, not for the public repo
+AI _ Full-Stack Engineer — Take-Home.pdf
+INTERVIEW_PREP.md
+Interview Assignment Presentation.pdf
+PRESENTATION_SCRIPT.md
